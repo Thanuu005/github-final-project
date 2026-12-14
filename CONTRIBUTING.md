@@ -27,4 +27,6 @@ Thank you for your interest in contributing to this project!
 
 ## Code of Conduct
 
-All contributors are expected to follow the project's
+All contributors are expected to follow the project's Code of Conduct.
+
+Thank you for helping improve this project!
